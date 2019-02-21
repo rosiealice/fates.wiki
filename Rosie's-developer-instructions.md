@@ -1,10 +1,12 @@
 
-1. Fork NGEET/FATES
+1. Fork NGEET/FATES into https://github.com/rosiealice/fates/
 
-2. Checkout CTSM <br>
-**git clone -b clm5.0.000 https://github.com/ESCOMP/ctsm.git clm5.0**<br>
-**cd clm5.0**. <br>
-**./manage_externals/checkout_externals**
+2. Checkout CTSM 
+```
+git clone -b clm5.0.000 https://github.com/ESCOMP/ctsm.git clm5.0
+cd clm5.0**. 
+./manage_externals/checkout_externals
+'''
 
 3. Go into sandbox:  <br>
 **clm clm5.0/cime/scripts**
