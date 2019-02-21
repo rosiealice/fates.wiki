@@ -11,7 +11,7 @@
 
 3. Go into sandbox
 ```
-cd ctsm/cime/scripts**
+cd ctsm/cime/scripts
 ```
 4. Make a test case with vanilla clm5 to check sandbox
 ```
@@ -22,10 +22,10 @@ cd ctsm_test_case
 xmlchange STOP_N=10
 ./xmlchange STOP_OPTION=nyears
 ./xmlchange CLM_FORCE_COLDSTART=on
-./case.setup**
+./case.setup
 ```
 
-5. Make a FATES test case with to check sandbox FATES version<br>
+5. Make a FATES test case with to check sandbox FATES version
 ```
 **./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates
 cd clm5-fates_test_case
@@ -42,19 +42,23 @@ cd clm5-fates_test_case
 cd ../../../src/fates/**
 ```
 
-7. Check, with **git remote -v** that we are in the fates-release repo. <br>
-_origin    https://github.com/NCAR/fates-release (fetch)_
+7. Check we are in the fates-release repo. 
+```
+git remote -v
+```
 
-8. Add external repos: <br>
-**git remote add ngeet_repo git@github.com:NGEET/fates.git<br>
-git remote add ngeet_repo git@github.com:NGEET/fates.git**
+8. Add external repos: 
+```
+git remote add ngeet_repo git@github.com:NGEET/fates.git
+git remote add ngeet_repo git@github.com:NGEET/fates.git
+```
 
-9. Add my repo<br>
-**git remote add rosie_fates_repo git@github.com:rosiealice/fates.git**
+9. Add `my` repo
+```
+git remote add rosie_fates_repo git@github.com:rosiealice/fates.git
+```
 
-#### 0-8. (optional) Staying up-to-date with NGEET/ master
-
-Synchronize your "master" branch with the NGEET/ repository
+10. Synchronize your "master" branch with the NGEET/repository
 
 ```
 > cd fates
