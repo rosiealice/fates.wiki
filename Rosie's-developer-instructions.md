@@ -1,11 +1,12 @@
 
 1. Fork NGEET/FATES into https://github.com/rosiealice/fates/
+####
+2. Clone CTSM 
 
-2. Checkout CTSM 
 ```
-git clone -b clm5.0.000 https://github.com/ESCOMP/ctsm.git clm5.0
-cd clm5.0**. 
-./manage_externals/checkout_externals
+> git clone https://github.com/ESCOMP/ctsm.git
+> cd ctsm
+> ./manage_externals/checkout_externals
 ```
 
 3. Go into sandbox:  <br>
