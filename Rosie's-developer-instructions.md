@@ -9,31 +9,38 @@
 > ./manage_externals/checkout_externals
 ```
 
-3. Go into sandbox:  <br>
-**clm clm5.0/cime/scripts**
-
-4. Make a test case with vanilla clm5 to check sandbox<br>
-**./create_newcase --case clm5_test_case --res f45_f45_mg37 --compset I2000Clm50BgcCrop --run-unsupported<br>
-cd clm5_test_case<br>
-./case.setup<br>
-./case.build<br>
-xmlchange STOP_N=10<br>
-./xmlchange STOP_OPTION=nyears<br>
-./xmlchange CLM_FORCE_COLDSTART=on<br>
+3. Go into sandbox
+```
+cd ctsm/cime/scripts**
+```
+4. Make a test case with vanilla clm5 to check sandbox
+```
+./create_newcase --case ctsm_test_case --res f45_f45_mg37 --compset I2000Clm50BgcCrop --run-unsupported
+cd ctsm_test_case
+./case.setup
+./case.build
+xmlchange STOP_N=10
+./xmlchange STOP_OPTION=nyears
+./xmlchange CLM_FORCE_COLDSTART=on
 ./case.setup**
+```
 
 5. Make a FATES test case with to check sandbox FATES version<br>
-**./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates<br>
-cd clm5-fates_test_case<br>
-./case.setup<br>
-./case.build<br>
-./xmlchange STOP_N=10<br>
-./xmlchange STOP_OPTION=nyears<br>
-./xmlchange CLM_FORCE_COLDSTART=on<br>
-./case.submit<br>**
+```
+**./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates
+cd clm5-fates_test_case
+./case.setup
+./case.build
+./xmlchange STOP_N=10
+./xmlchange STOP_OPTION=nyears
+./xmlchange CLM_FORCE_COLDSTART=on
+./case.submit
+```
 
-6. Go to FATES code:<br>
-**cd ../../../src/fates/**
+6. Go to FATES code:
+```
+cd ../../../src/fates/**
+```
 
 7. Check, with **git remote -v** that we are in the fates-release repo. <br>
 _origin    https://github.com/NCAR/fates-release (fetch)_
