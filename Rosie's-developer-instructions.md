@@ -14,7 +14,6 @@
 cd ctsm/cime/scripts
 ```
 4. Make a test case with vanilla clm5 to check sandbox
-
 ```
 ./create_newcase --case ctsm_test_case --res f45_f45_mg37 --compset I2000Clm50BgcCrop --run-unsupported
 cd ctsm_test_case
@@ -97,9 +96,9 @@ cd clm5-fates_test_case_2
 ./case.submit
 ```
 
-13. Modify code...
+13. Modify code.
 
-14. Make new case to test modifications:<br>
+14. Make new case to test modifications:
 ```
 ./create_newcase --case clm5-fates_btranmod --res f45_f45_mg37 --compset I2000Clm50Fates
 cd clm5-fates_test_case_2
