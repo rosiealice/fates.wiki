@@ -39,7 +39,7 @@ cd clm5-fates_test_case
 
 6. Go to FATES code:
 ```
-cd ../../../src/fates/**
+cd ../../../src/fates/
 ```
 
 7. Check we are in the fates-release repo. 
@@ -47,9 +47,8 @@ cd ../../../src/fates/**
 git remote -v
 ```
 
-8. Add external repos: 
+8. Add FATES development repo: 
 ```
-git remote add ngeet_repo git@github.com:NGEET/fates.git
 git remote add ngeet_repo git@github.com:NGEET/fates.git
 ```
 
@@ -58,8 +57,7 @@ git remote add ngeet_repo git@github.com:NGEET/fates.git
 git remote add rosie_fates_repo git@github.com:rosiealice/fates.git
 ```
 
-10. Synchronize your "master" branch with the NGEET/repository
-
+10. Synchronize "master" branch with the NGEET/repository
 ```
 > cd fates
 > git remote add ngeet_repo https://github.com/NGEET/fates.git
