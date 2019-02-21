@@ -14,6 +14,7 @@
 cd ctsm/cime/scripts
 ```
 4. Make a test case with vanilla clm5 to check sandbox
+
 ```
 ./create_newcase --case ctsm_test_case --res f45_f45_mg37 --compset I2000Clm50BgcCrop --run-unsupported
 cd ctsm_test_case
@@ -27,7 +28,7 @@ xmlchange STOP_N=10
 
 5. Make a FATES test case with to check sandbox FATES version
 ```
-**./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates
+./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates
 cd clm5-fates_test_case
 ./case.setup
 ./case.build
