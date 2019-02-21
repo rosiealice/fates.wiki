@@ -6,7 +6,7 @@
 git clone -b clm5.0.000 https://github.com/ESCOMP/ctsm.git clm5.0
 cd clm5.0**. 
 ./manage_externals/checkout_externals
-'''
+```
 
 3. Go into sandbox:  <br>
 **clm clm5.0/cime/scripts**
