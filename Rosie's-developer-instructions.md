@@ -68,8 +68,8 @@ git remote add rosie_fates_repo git@github.com:rosiealice/fates.git
 > git pull ngeet_repo master
 ```
 
-_Make sure that the land-model and FATES have the same API version. In E3SM the API versions should always match.  In CTSM, we have a special branch that maintains API compatability with FATES master._
-
+11. Make sure that the land-model and FATES have the same API version.
+In CTSM, we have a special branch that maintains API compatability with FATES master.  
 Change the branch from CTSM master, to CTSM "fates_next_api".
 
 ```
@@ -79,53 +79,66 @@ Change the branch from CTSM master, to CTSM "fates_next_api".
 
 ```
 
-10. Do instructions from [FATES development workflow page](https://github.com/NGEET/fates/wiki/FATES-Development-Workflow)<br>
+11. Create and switch to new feature branch, e.g.
+ 
 ```
-**git checkout master<br>
-git fetch origin<br>
-git pull origin master<br>**
+git checkout -b deeproots
 ```
 
-11. Switch to new feature branch, e.g. <br>
-**git checkout -b deeproots**
-
-12. Make another FATES test case with to double check branch FATES version<br>
-**./create_newcase --case clm5-fates_test_case_2 --res f45_f45_mg37 --compset I2000Clm50Fates<br>
-cd clm5-fates_test_case_2<br>
-./case.setup<br>
-./case.build<br>
-./xmlchange STOP_N=10<br>
-./xmlchange STOP_OPTION=nyears<br>
-./xmlchange CLM_FORCE_COLDSTART=on<br>
-./case.submit<br>**
+12. Make another FATES test case with to double check branch FATES version
+```
+./create_newcase --case clm5-fates_test_case_2 --res f45_f45_mg37 --compset I2000Clm50Fates
+cd clm5-fates_test_case_2
+./case.setup
+./case.build
+./xmlchange STOP_N=10
+./xmlchange STOP_OPTION=nyears
+./xmlchange CLM_FORCE_COLDSTART=on
+./case.submit
+```
 
 13. Modify code...
 
 14. Make new case to test modifications:<br>
-**./create_newcase --case clm5-fates_btranmod --res f45_f45_mg37 --compset I2000Clm50Fates<br>
-cd clm5-fates_btranmod
+```
+./create_newcase --case clm5-fates_btranmod --res f45_f45_mg37 --compset I2000Clm50Fates
+cd clm5-fates_test_case_2
 ./case.setup
-./case.build<br>
-./xmlchange STOP_N=10<br>
-./xmlchange STOP_OPTION=nyears<br>
-./xmlchange CLM_FORCE_COLDSTART=on<br>
-./case.submit<br>**
+./case.build
+./xmlchange STOP_N=10
+./xmlchange STOP_OPTION=nyears
+./xmlchange CLM_FORCE_COLDSTART=on
+./case.submit
+```
 
-15. Commit modifications to branch:<br>
-**git commit -m "btran modifications for deep water access"**
+15. Commit modifications to branch:
+```
+git add biogeophys/EDBtranMod.F90
+git commit -m "btran modifications for deep water access"
+```
 
-16. Check for new updates on NGEET/FATES <br>
-**git pull ngeet_repo master**
+16. Check for new updates on NGEET/FATES
+```
+git pull ngeet_repo master
+```
 
-17. Go back to feature branch<br>
-**git checkout deeproots**
+17. Go back to feature branch
+```
+git checkout deeproots
+```
 
-18. Merge changes back in from ngeet_repo <br>
-**git merge master**
+18. Merge changes back into branch in from ngeet_repo via master branch. 
+```
+git merge master
+```
 
-19. Push committed changes back onto fork <br>
-**git push rosie_fates_repo deeproots**
+19. Push committed changes back onto fork 
+```
+git push rosie_fates_repo deeproots
+```
 
 20. Go look at https://github.com/rosiealice/fates/branches to check that all is well. 
+
+21. Make pull request using web interface as per https://github.com/NGEET/fates/wiki/Commit-and-Pull-Request-Protocols
 
 
