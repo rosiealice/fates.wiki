@@ -19,9 +19,13 @@ cd ctsm/cime/scripts
 cd ctsm_test_case
 ./case.setup
 ./case.build
-xmlchange STOP_N=10
-./xmlchange STOP_OPTION=nyears
-./xmlchange CLM_FORCE_COLDSTART=on
+./xmlchange --id STOP_N --val 10
+./xmlchange --id RUN_STARTDATE --val '2001-01-01'
+./xmlchange --id STOP_OPTION --val nyears
+./xmlchange --id CLM_FORCE_COLDSTART --val on
+./xmlchange --id JOB_WALLCLOCK_TIME --val 8:00
+./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
+./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
 ./case.setup
 ```
 
@@ -31,9 +35,13 @@ xmlchange STOP_N=10
 cd clm5-fates_test_case
 ./case.setup
 ./case.build
-./xmlchange STOP_N=10
-./xmlchange STOP_OPTION=nyears
-./xmlchange CLM_FORCE_COLDSTART=on
+./xmlchange --id STOP_N --val 10
+./xmlchange --id RUN_STARTDATE --val '2001-01-01'
+./xmlchange --id STOP_OPTION --val nyears
+./xmlchange --id CLM_FORCE_COLDSTART --val on
+./xmlchange --id JOB_WALLCLOCK_TIME --val 8:00
+./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
+./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
 ./case.submit
 ```
 
