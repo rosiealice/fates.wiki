@@ -57,7 +57,7 @@ git remote -v
 
 8. Add FATES development repo: 
 ```
-git remote add ngeet_repo git@github.com:NGEET/fates.git
+git remote add ngeet_repo https://github.com/NGEET/fates.git
 ```
 
 9. Add `my` repo
@@ -68,8 +68,6 @@ git remote add rosie_fates_repo git@github.com:rosiealice/fates.git
 10. Synchronize "master" branch with the NGEET/repository
 ```
 > cd fates
-> git remote add ngeet_repo https://github.com/NGEET/fates.git
-> git remote -v
 > git fetch ngeet_repo
 > git checkout master
 > git pull ngeet_repo master
