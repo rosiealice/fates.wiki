@@ -62,7 +62,7 @@ git remote add ngeet_repo https://github.com/NGEET/fates.git
 
 9. Add `my` repo
 ```
-git remote add rosie_fates_repo git@github.com:rosiealice/fates.git
+git remote add rosie_fates_repo  https://github.com/rosiealice/fates
 ```
 
 10. Synchronize "master" branch with the NGEET/repository
