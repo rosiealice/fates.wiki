@@ -89,6 +89,8 @@ Change the branch from CTSM master, to CTSM "fates_next_api".
 ```
 git checkout -b deeproots
 ```
+note on how to work with an existing branch..
+https://www.atlassian.com/git/tutorials/syncing/git-fetch
 
 12. Make another FATES test case with to double check branch FATES version
 ```
