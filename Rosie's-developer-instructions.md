@@ -1,14 +1,13 @@
 These instructions are basic setup instructions for doing FATES development in the context of CTSM. 
 
-(obviously, change 'rosiealice' for your own username on github)
-
-1. Fork NGEET/FATES into https://github.com/rosiealice/fates/
 ####
-2. Clone CTSM 
+1. Clone CTSM 
 
 ```
 > git clone https://github.com/ESCOMP/ctsm.git
 > cd ctsm
+
+2. Check out external pieces of code, including FATES. 
 > ./manage_externals/checkout_externals
 ```
 
@@ -63,7 +62,13 @@ git remote -v
 git remote add ngeet_repo https://github.com/NGEET/fates.git
 ```
 
-9. Add `my` repo
+9. Make your own fork of FATES
+In a web browser, go to https://github.com/NGEET/FATES and press 'fork'
+
+This should now be in https://github.com/rosiealice/fates/
+  (obviously, change 'rosiealice' for your own username on github)
+
+Add this repo to your remotes (back in terminal) 
 ```
 git remote add rosie_fates_repo  https://github.com/rosiealice/fates
 ```
