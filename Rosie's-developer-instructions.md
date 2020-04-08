@@ -103,13 +103,16 @@ https://www.atlassian.com/git/tutorials/syncing/git-fetch
 12. Make another FATES test case with to double check branch FATES version
 ```
 cd ../cime/scripts/
-./create_newcase --case clm5-fates_test_case_2 --res f45_f45_mg37 --compset I2000Clm50Fates
+./create_newcase --case clm5-fates_test_case_2 --res f45_f45_mg37 --compset I2000Clm50Fates --run-unsupported
 cd clm5-fates_test_case_2
 ./case.setup
 ./case.build
 ./xmlchange STOP_N=10
 ./xmlchange STOP_OPTION=nyears
 ./xmlchange CLM_FORCE_COLDSTART=on
+./xmlchange --id JOB_WALLCLOCK_TIME --val 8:00
+./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
+./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
 ./case.submit
 ```
 
