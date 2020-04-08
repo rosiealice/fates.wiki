@@ -31,7 +31,7 @@ cd ctsm_test_case
 
 5. Make a FATES test case with to check sandbox FATES version
 ```
-./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates
+./create_newcase --case clm5-fates_test_case --res f45_f45_mg37 --compset I2000Clm50Fates --run-unsupported
 cd clm5-fates_test_case
 ./case.setup
 ./case.build
