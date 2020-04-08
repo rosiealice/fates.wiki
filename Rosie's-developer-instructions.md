@@ -1,3 +1,6 @@
+These instructions are basic setup instructions for doing FATES development in the context of CTSM. 
+
+(obviously, change 'rosiealice' for your own username on github)
 
 1. Fork NGEET/FATES into https://github.com/rosiealice/fates/
 ####
@@ -67,7 +70,7 @@ git remote add rosie_fates_repo  https://github.com/rosiealice/fates
 
 10. Synchronize "master" branch with the NGEET/repository
 ```
-> cd fates
+
 > git fetch ngeet_repo
 > git checkout master
 > git pull ngeet_repo master
