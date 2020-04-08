@@ -11,7 +11,7 @@
 
 3. Go into sandbox
 ```
-cd ctsm/cime/scripts
+cd cime/scripts
 ```
 4. Make a test case with vanilla clm5 to check sandbox
 ```
@@ -26,7 +26,7 @@ cd ctsm_test_case
 ./xmlchange --id JOB_WALLCLOCK_TIME --val 8:00
 ./xmlchange --id DATM_CLMNCEP_YR_START --val 1996
 ./xmlchange --id DATM_CLMNCEP_YR_END --val 2001
-./case.setup
+./case.submit
 ```
 
 5. Make a FATES test case with to check sandbox FATES version
