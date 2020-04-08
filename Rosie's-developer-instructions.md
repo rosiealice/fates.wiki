@@ -102,6 +102,7 @@ https://www.atlassian.com/git/tutorials/syncing/git-fetch
 
 12. Make another FATES test case with to double check branch FATES version
 ```
+cd ../cime/scripts/
 ./create_newcase --case clm5-fates_test_case_2 --res f45_f45_mg37 --compset I2000Clm50Fates
 cd clm5-fates_test_case_2
 ./case.setup
