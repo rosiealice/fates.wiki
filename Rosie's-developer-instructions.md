@@ -22,7 +22,7 @@ cd ctsm_test_case
 ./case.setup
 ./case.build
 ./xmlchange --id STOP_N --val 10
-./xmlchange --id RUN_STARTDATE --val '2001-01-01'
+./xmlchange --id RUN_STARTDATE --val '1996-01-01'
 ./xmlchange --id STOP_OPTION --val nyears
 ./xmlchange --id CLM_FORCE_COLDSTART --val on
 ./xmlchange --id JOB_WALLCLOCK_TIME --val 8:00
