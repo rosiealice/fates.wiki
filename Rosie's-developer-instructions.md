@@ -81,16 +81,7 @@ git remote add rosie_fates_repo  https://github.com/rosiealice/fates
 > git pull ngeet_repo master
 ```
 
-11. Make sure that the land-model and FATES have the same API version.
-In CTSM, we have a special branch that maintains API compatability with FATES master.  
-Change the branch from CTSM master, to CTSM "fates_next_api".
 
-```
-> cd ..
-> git fetch origin
-> git checkout -b fates_next_api origin/fates_next_api
-
-```
 
 11. Create and switch to new feature branch, e.g.
  
