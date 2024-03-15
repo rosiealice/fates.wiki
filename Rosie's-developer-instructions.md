@@ -151,4 +151,4 @@ git push rosie_fates_repo deeproots
 
 21. Make pull request using web interface as per https://github.com/NGEET/fates/wiki/Commit-and-Pull-Request-Protocols
 
-
+IF YOU GET STUCK IN DETACHED HEAD STATE, USE git reset TO GO BACK TO EARLIER COMMIT. 
