@@ -26,8 +26,8 @@ cd ctsm_test_case
 ./xmlchange --id STOP_OPTION --val nyears
 ./xmlchange --id CLM_FORCE_COLDSTART --val on
 ./xmlchange --id JOB_WALLCLOCK_TIME --val 06:00:00
-./xmlchange --id YR_START --val 1996
-./xmlchange --id YR_END --val 2001
+./xmlchange --id DATM_YR_START --val 1996
+./xmlchange --id DATM_YR_END --val 2001
 ./case.submit
 ```
 
@@ -42,8 +42,8 @@ cd clm5-fates_test_case
 ./xmlchange --id STOP_OPTION --val nyears
 ./xmlchange --id CLM_FORCE_COLDSTART --val on
 ./xmlchange --id JOB_WALLCLOCK_TIME --val 06:00:00
-./xmlchange --id YR_START --val 1996
-./xmlchange --id YR_END --val 2001
+./xmlchange --id DATM_YR_START --val 1996
+./xmlchange --id DATM_YR_END --val 2001
 ./case.submit
 ```
 
